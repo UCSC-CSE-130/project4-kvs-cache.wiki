@@ -196,7 +196,7 @@ GET CACHE HIT RATE: nan%
 
 ## Limitations & Notes
 
-- The maximum length for keys and values are `KVS_KEY_MAX` and `KVS_VALUE_MAX`, respectively, defined in `constants.h`. You can assume that both keys and values consist of ASCII characters.
+- The maximum length for keys and values are `KVS_KEY_MAX` and `KVS_VALUE_MAX`, respectively, defined in `constants.h`. You can assume that keys are valid as filenames and values consist of ASCII characters.
 - You can assume the key-value store is called on a single thread.
 - `make` must create `client`.
 - All source files must be formatted using `clang-format`. Run `make format` to format `.c` and `.h` files.
